@@ -26,6 +26,8 @@ SMA7 = 51900          # 7-day moving average
 RESISTANCE = 47900    # first resistance band
 TARGET_CUT = 60000    # Standard Chartered year-end target after 4 Dec cut
 DAILY_ISSUANCE = 450  # BTC/day since the April 2024 halving
+# Holiday liquidity thins after mid-December: the same ETF bid moves
+# price further, which is why the range is wide relative to the call.
 
 # The call: oversold short-covering plus thin holiday liquidity lifts BTC
 # back through its 7-day average, but the 4 Dec target cut caps chasing,
@@ -33,7 +35,7 @@ DAILY_ISSUANCE = 450  # BTC/day since the April 2024 halving
 CALL = 54500
 RANGE_LOW = 50500
 RANGE_HIGH = 58500
-CONFIDENCE = 55
+CONFIDENCE = 55  # moderate: bounce mechanics clear, macro cap unclear
 
 
 def candidates():
